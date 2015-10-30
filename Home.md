@@ -19,7 +19,7 @@ Tools:
 * [GMAP](http://research-pub.gene.com/gmap/)
 * [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
 
-GMAP-fusion comes bundled with [FusionFilter](https://github.com/FusionFilter/FusionFilter/wiki).
+>Note, GMAP-fusion comes bundled with [FusionFilter](https://github.com/FusionFilter/FusionFilter/wiki).
 
 Data:
 
