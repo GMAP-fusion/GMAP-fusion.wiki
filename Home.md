@@ -92,4 +92,3 @@ In the output directory, you'll find a file 'GMAP-fusion.final' that contains a 
 ## Questions, Comments, etc?
 
 Visit our google group at <https://groups.google.com/forum/#!forum/trinity_ctat_users>
-~
