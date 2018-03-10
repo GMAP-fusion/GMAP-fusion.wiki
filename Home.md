@@ -16,10 +16,10 @@ The following tools and data resources are required for GMAP-fusion:
 
 Tools:
 
-* [GMAP](http://research-pub.gene.com/gmap/)
+* [GMAP v2017-11-15](http://research-pub.gene.com/gmap/src/gmap-gsnap-2017-11-15.tar.gz)
 * [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
 
->Note, GMAP-fusion comes bundled with [FusionFilter](https://github.com/FusionFilter/FusionFilter/wiki).
+>Note, GMAP-fusion comes bundled with [FusionFilter](https://github.com/FusionFilter/FusionFilter/wiki) and [DISCASM](https://github.com/DISCASM/DISCASM/wiki)
 
 Data:
 
