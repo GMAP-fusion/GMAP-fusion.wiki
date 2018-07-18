@@ -25,6 +25,12 @@ Data:
 
 * Data resources are provided for fusion-finding with human transcriptomes.  Visit the [FusionFilter](https://github.com/FusionFilter/FusionFilter/wiki) website for links to data, or instructions on how to set up your own custom data resources for use with GMAP-fusion.
 
+## 3 ways to get started:
+1. git clone https://github.com/GMAP-fusion/GMAP-fusion.git
+2. [Conda installation](https://github.com/GMAP-fusion/GMAP-fusion/wiki/Conda-installation)
+3. [Galaxy toolshed installation of the tool](https://github.com/GMAP-fusion/GMAP-fusion/wiki/Galaxy-toolshed-installation-of-the-tool)
+4. Run this tool via our [Trinity CTAT Galaxy Portal](https://galaxy.ncgas-trinity.indiana.edu).
+
 ## Running GMAP-fusion
 
 GMAP-fusion can be invoked like so:
